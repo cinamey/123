@@ -2,9 +2,7 @@
 
 C 盘快满了，先看是哪几个文件占地方。视频会议总卡，换个房间再测一次。整理了 10 个能在 Windows 上用的 GitHub 项目，从检查下载文件到手机传视频，按需挑一个就行。测速和查公网 IP 这两项，打开网页就能用。
 
-[阅读 PDF 图卡](./GitHub电脑工具箱·10张图卡.pdf) · [下载 10 张 PNG](./10张竖版图卡PNG.zip?raw=true) · [查看纯文字版](./10篇电脑工具分享文案.txt) · [下载 Word 文案](./10篇电脑工具分享文案.docx?raw=true)
-
-![清理浏览器缓存、测网速和查看磁盘占用的三张示例图卡](./图卡预览.png)
+[查看纯文字版，含 10 篇分享文案和参考链接](./10篇电脑工具分享文案.txt)
 
 ## 按用途找工具
 
@@ -21,7 +19,7 @@ C 盘快满了，先看是哪几个文件占地方。视频会议总卡，换个
 | 硬盘健康 | [CrystalDiskInfo](https://github.com/hiyohiyo/CrystalDiskInfo) | Windows · 图形界面 | [官方下载](https://crystalmark.info/en/software/crystaldiskinfo/) |
 | 手机电脑互传 | [LocalSend](https://github.com/localsend/localsend) | 手机 + 电脑 · 局域网 | [官方下载](https://localsend.org/zh-CN/download) |
 
-在 GitHub 发布页下载时，展开 **Assets**，选适合自己系统的安装包或便携包。标着 **Source code** 的是源码包。图卡里的硬件配置、网速和文件大小均为示例。
+在 GitHub 发布页下载时，展开 **Assets**，选适合自己系统的安装包或便携包。标着 **Source code** 的是源码包。
 
 ## 10 篇使用小贴士
 
